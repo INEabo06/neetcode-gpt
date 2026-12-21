@@ -8,8 +8,7 @@ class Solution:
         # z is a 1D NumPy array
         # Formula: 1 / (1 + e^(-z))
         # return np.round(your_answer, 5)
-        for i,val in enumerate(z):
-            z[i] = 1/(1 + math.exp(-val))
+        z = 1/(1 + np.exp(-z))
         return np.round(z,5)
 
     def relu(self, z: NDArray[np.float64]) -> NDArray[np.float64]:
