@@ -8,7 +8,7 @@ class Solution:
         # z is a 1D NumPy array of logits
         # Hint: subtract max(z) for numerical stability before computing exp
         # return np.round(your_answer, 4)
-        z = z - np.max(z)
-        z = np.exp(z) / np.sum(np.exp(z))
+        exp_z = np.exp(z - np.max(z))
+        z = exp_z / np.sum(exp_z)
         return np.round(z,4)
         pass
